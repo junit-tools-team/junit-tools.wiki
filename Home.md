@@ -5,4 +5,4 @@
 
 `		param1 = null;`
 		`Deencapsulation.invoke(testSubject, "doSmth", new Object[] {`
-				`**String.class**, param2 });`
+				`*String.class*, param2 });`
